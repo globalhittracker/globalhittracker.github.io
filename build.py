@@ -136,7 +136,7 @@ def product_page(p):
 <section class="band"><div class="wrap">
  <div class="top"><div>
   <p class="tag">Released {E(fdate(p["release"]))}</p>
-  <h1>{E(p["name"])}: which top hits have been pulled</h1>
+  <h1>{E(p["name"])}</h1>
   <p class="sub">{E(p["about"])}</p>
  </div><div class="stats">
   <div class="stat"><b>{surf}/{tot}</b><span>hits surfaced</span></div>
