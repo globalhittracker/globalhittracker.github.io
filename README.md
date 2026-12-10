@@ -16,7 +16,7 @@ A static site that tracks which top hits (debut patch autos, 1/1s, low-numbered 
 | `id` | Unique id, e.g. `rdpa-murakami` |
 | `player`, `team` | Who |
 | `tier` | `rdpa`, `rookie`, `star` or `hof` (labels set per product in `tiers`) |
-| `sub` | Debut patches only: `chase` (shown as a full card) or `other` (shown in the all-debut-patches table) |
+| `sub` | Patch sets only (debut patches in baseball, Prem1ere Patches in football): `chase` (shown as a full card) or `other` (shown in the all-debut-patches table) |
 | `group` | The player the card belongs to (for grouping) |
 | `card`, `code` | Card name and number |
 | `run` | Print run: 1 for a 1/1, 4 for a set of printing plates, 5 for /5, 8 for /8, 10 for /10 |
