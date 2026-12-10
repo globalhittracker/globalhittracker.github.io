@@ -19,7 +19,9 @@ A static site that tracks which top hits (debut patch autos, 1/1s, low-numbered 
 | `sub` | Debut patches only: `chase` (shown as a full card) or `other` (shown in the all-debut-patches table) |
 | `group` | The player the card belongs to (for grouping) |
 | `card`, `code` | Card name and number |
-| `run` | Print run: 1 for a 1/1, 4 for a set of printing plates, 5 for /5, 8 for /8, 10 for /10, 0 for unnumbered short prints and variations (counts as surfaced once any copy is seen) |
+| `run` | Print run: 1 for a 1/1, 4 for a set of printing plates, 5 for /5, 8 for /8, 10 for /10 |
+
+Only serial-numbered cards go on a chase list. Unnumbered short prints and image variations are left out because there's no way to tell how many remain.
 | `q` | Search phrase used for the one-tap search buttons |
 | `copiesSeen` | Copies surfaced so far, never above `run` |
 | `sightings` | List of `{date, kind, url, note, by}`; `kind` is `ebay-listed`, `ebay-sold`, `social` or `news` |
