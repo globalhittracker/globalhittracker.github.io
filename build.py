@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 E = lambda s: html.escape(str(s if s is not None else ''), quote=True)
 site = json.load(open(os.path.join(ROOT, 'data/site.json')))
 KIND = {'ebay-listed': 'eBay listing', 'ebay-sold': 'eBay sale', 'social': 'Social post', 'news': 'Report'}
-TIER_ORDER = {'rdpa': 0, 'rookie': 1, 'hof': 2}
+TIER_ORDER = {'rdpa': 0, 'rookie': 1, 'star': 2, 'hof': 3}
 
 def safe(u):
     return u if isinstance(u, str) and u.startswith('https://') else ''
@@ -25,7 +25,8 @@ def ebay(q, sold=False):
 
 def state(h):
     n, r = h.get('copiesSeen', 0), h.get('run', 1)
-    return 'open' if n <= 0 else 'done' if n >= r else 'part'
+    if n <= 0: return 'open'
+    return 'done' if (r == 0 or n >= r) else 'part'
 
 def fdate(s):
     try: return datetime.date.fromisoformat(s[:10]).strftime('%b %-d, %Y')
@@ -82,6 +83,7 @@ def slab(h, prefix):
     s, n, r = state(h), h.get('copiesSeen', 0), h.get('run', 1)
     one = r == 1
     if s == 'open': pill = '<span class="pill">Not seen yet</span>'
+    elif r == 0: pill = '<span class="pill done">Seen</span>'
     elif s == 'done': pill = f'<span class="pill {"one" if one else "done"}">{"Pulled" if one else f"All {r} surfaced"}</span>'
     else: pill = f'<span class="pill part">{n} of {r} seen</span>'
     sg = ''
@@ -96,10 +98,11 @@ def slab(h, prefix):
     links = [('eBay', ebay(q)), ('eBay sold', ebay(q, True)),
              ('X', f'https://x.com/search?q={qq}&f=live'),
              ('Reddit', f'https://www.reddit.com/search/?q={qq}&sort=new'),
-             ('YouTube', f'https://www.youtube.com/results?search_query={qq}&sp=CAI%253D')]
+             ('YouTube', f'https://www.youtube.com/results?search_query={qq}&sp=CAI%253D'),
+             ('Whatnot', f'https://www.whatnot.com/search?query={qq}')]
     la = ''.join(f'<a href="{E(u)}" rel="nofollow noopener" target="_blank">{t}</a>' for t, u in links)
     text = f"{h['player']} {h['card']} {h.get('code','')} {h.get('team','')}".lower()
-    run = '1/1' if one else f'/{r}'
+    run = '1/1' if one else ('SSP' if r == 0 else f'/{r}')
     return (f'<article class="slab" id="{E(h["id"])}" data-tier="{E(h["tier"])}" data-state="{s}" data-text="{E(text)}">'
             f'<div class="lab"><b>{E(h.get("code",""))}</b><span>{E(h.get("team",""))}</span><b>{run}</b></div>'
             f'<div class="body"><h3>{E(h["player"])}</h3><p class="card">{E(h["card"])}</p>{pill}'
@@ -107,7 +110,22 @@ def slab(h, prefix):
 
 def product_page(p):
     surf, tot, rs, rt = counts(p)
-    hits = sorted(p['hits'], key=lambda h: (state(h) == 'open', TIER_ORDER.get(h['tier'], 9), h.get('rank', 99)))
+    hits = [h for h in p['hits'] if not (h['tier'] == 'rdpa' and h.get('sub') == 'other')]
+    hits.sort(key=lambda h: (TIER_ORDER.get(h['tier'], 9), h.get('rank', 99)))
+    rdall = sorted([h for h in p['hits'] if h['tier'] == 'rdpa'], key=lambda h: (h.get('team', ''), h['player']))
+    def rdrow(h):
+        s = state(h)
+        src = ''
+        if h.get('sightings'):
+            x = sorted(h['sightings'], key=lambda x: x.get('date', ''))[-1]
+            u = safe(x.get('url'))
+            src = f'<a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(fdate(x.get("date")))}</a>' if u else E(fdate(x.get('date')))
+        status = '<span class="pill one">Pulled</span>' if s != 'open' else '<span class="muted">Not seen yet</span>'
+        rid = f' id="{E(h["id"])}"' if h.get('sub') == 'other' else ''
+        return (f'<tr{rid} data-state="{s}"><td>{E(h["player"])}</td><td>{E(h["team"])}</td>'
+                f'<td>{E(h["code"])}</td><td>{status}</td><td class="d">{src}</td></tr>')
+    rdrows = ''.join(rdrow(h) for h in rdall)
+    rdfound = sum(state(h) != 'open' for h in rdall)
     tiers = ''.join(f'<button data-t="{k}" aria-pressed="false">{E(v)}</button>' for k, v in p['tiers'].items())
     pulls = sorted(p.get('pulls', []), key=lambda x: x.get('date', ''), reverse=True)
     prow = ''.join(
@@ -122,7 +140,7 @@ def product_page(p):
   <p class="sub">{E(p["about"])}</p>
  </div><div class="stats">
   <div class="stat"><b>{surf}/{tot}</b><span>hits surfaced</span></div>
-  <div class="stat"><b>{rs}/{rt}</b><span>debut patches found</span></div>
+  <div class="stat"><b>{rs}/{rt}</b><span>debut patches pulled</span></div>
   <div class="stat"><b class="sm"><time datetime="{E(last)}" data-local>{E(fdate(last))}</time></b><span>last checked</span></div>
  </div></div>
  <div class="wall" id="wall" aria-label="Every tracked hit">{wall(p["hits"])}</div>
@@ -137,6 +155,12 @@ def product_page(p):
 <section class="band"><div class="wrap">
  <div class="grid" id="grid">{"".join(slab(h, p["searchPrefix"]) for h in hits)}</div>
  <p class="empty" id="noMatch" hidden>No cards match these filters.</p>
+</div></section>
+<section class="band" id="all-debut-patches" style="border-top:1px solid var(--line)"><div class="wrap">
+ <h2 style="font-size:30px;margin-bottom:6px">All {len(rdall)} debut patches</h2>
+ <p class="muted" style="margin:0 0 14px">{rdfound} known pulled. Sorted by team; the date links to the source.</p>
+ <label class="chk"><input type="checkbox" id="rdOnly"> Show pulled only</label>
+ <div class="scroll"><table class="rd stack" id="rdTable"><thead><tr><th>Player</th><th>Team</th><th>Card</th><th>Status</th><th>Seen</th></tr></thead><tbody>{rdrows}</tbody></table></div>
 </div></section>
 <section class="band" style="border-top:1px solid var(--line)"><div class="wrap two">
  <div><h2>Other big pulls from this product</h2>

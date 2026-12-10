@@ -15,9 +15,11 @@ A static site that tracks which top hits (debut patch autos, 1/1s, low-numbered 
 |---|---|
 | `id` | Unique id, e.g. `rdpa-murakami` |
 | `player`, `team` | Who |
-| `tier` | `rdpa`, `rookie` or `hof` (labels set per product in `tiers`) |
+| `tier` | `rdpa`, `rookie`, `star` or `hof` (labels set per product in `tiers`) |
+| `sub` | Debut patches only: `chase` (shown as a full card) or `other` (shown in the all-debut-patches table) |
+| `group` | The player the card belongs to (for grouping) |
 | `card`, `code` | Card name and number |
-| `run` | Print run: 1 for a 1/1, 5 for /5 |
+| `run` | Print run: 1 for a 1/1, 4 for a set of printing plates, 5 for /5, 8 for /8, 10 for /10, 0 for unnumbered short prints and variations (counts as surfaced once any copy is seen) |
 | `q` | Search phrase used for the one-tap search buttons |
 | `copiesSeen` | Copies surfaced so far, never above `run` |
 | `sightings` | List of `{date, kind, url, note, by}`; `kind` is `ebay-listed`, `ebay-sold`, `social` or `news` |

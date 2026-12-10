@@ -96,3 +96,9 @@ td.d{white-space:nowrap}
 
 footer{border-top:1px solid var(--line);background:var(--panel);font-size:14px;color:var(--mute)}
 footer .wrap{padding-block:24px;display:grid;gap:8px}
+
+.chk{display:inline-flex;gap:8px;align-items:center;margin-bottom:10px;font-weight:600}
+.chk input{width:20px;height:20px}
+table.rd td,table.rd th{padding:6px}
+table.rd tr[hidden]{display:none}
+.wall{grid-template-columns:repeat(auto-fill,minmax(14px,1fr));gap:3px}

@@ -34,6 +34,10 @@
       apply();
     });
   }
+  const rdOnly = document.getElementById('rdOnly');
+  rdOnly?.addEventListener('change', () => {
+    for (const tr of document.querySelectorAll('#rdTable tbody tr')) tr.hidden = rdOnly.checked && tr.dataset.state === 'open';
+  });
   // Show "last checked" in the visitor's own time zone.
   for (const t of document.querySelectorAll('time[data-local]')) {
     const d = new Date(t.getAttribute('datetime'));
