@@ -194,7 +194,7 @@ def home(products):
         or '<tr><td colspan="3" class="muted">Nothing yet.</td></tr>'
     body = f'''<main>
 <section class="band"><div class="wrap">
- <h1 style="font-size:clamp(36px,5.5vw,56px);max-width:18ch">Which 1/1s and debut patches have been pulled?</h1>
+ <h1 style="font-size:clamp(36px,5.5vw,56px);max-width:18ch">The Biggest Hits from the Biggest Products</h1>
  <p class="sub">We track the top hits in new card releases — debut patch autos, SuperFractors and low-numbered autos of the top rookies and Hall of Famers — and mark each one the moment it shows up on eBay or social media, with a link to the proof.</p>
 </div></section>
 <section class="band" id="products" style="padding-top:0"><div class="wrap">
