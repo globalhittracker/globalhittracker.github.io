@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-10T20:30:00Z",
- "summary": "34 of the 106 Prem1ere Patch autos are known pulled, including Caleb Williams and Drake Maye on release day. Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-11T11:12:00Z",
+ "summary": "34 of the 106 Prem1ere Patch autos are known pulled, including Caleb Williams and Drake Maye on release day. Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1. Nothing new surfaced in the latest scan.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -5112,6 +5112,13 @@
      "kind": "news",
      "url": "https://binderiq.app/2026-topps-chrome-football",
      "note": "Pulled: Suncoast Sportscards",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2127832604749504768",
+     "note": "Posted by @SportsCardInv on X",
      "by": "scan"
     }
    ],

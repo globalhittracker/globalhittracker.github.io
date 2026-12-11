@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-11T10:45:00Z",
- "summary": "19 of the 197 debut patches are known pulled. The biggest so far is Jac Caglianone's, pulled in Hong Kong by General Card Store; Nolan McLean's and Didier Fuentes' also turned up overseas. None of the tracked SuperFractors, printing plates or low-numbered autos have surfaced yet.",
+ "lastScan": "2026-12-11T11:12:00Z",
+ "summary": "26 of the 197 debut patches are known pulled. The biggest so far is Jac Caglianone's, pulled in Hong Kong by General Card Store; the latest include Andrew Painter, Harry Ford and Noah Schultz. None of the tracked SuperFractors, printing plates or low-numbered autos have surfaced yet.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2627,8 +2627,16 @@
    "q": "Austin Pope debut patch auto",
    "rank": 100,
    "group": "Austin Pope",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "kind": "news",
+     "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
+     "note": "Marked pulled in TP35's tracker sheet; surfaced on eBay",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -2642,8 +2650,16 @@
    "q": "Andrew Painter debut patch auto",
    "rank": 100,
    "group": "Andrew Painter",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "kind": "news",
+     "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
+     "note": "Marked pulled in TP35's tracker sheet; surfaced via jthallett2 on Instagram",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3153,8 +3169,16 @@
    "q": "Cam Sanders debut patch auto",
    "rank": 100,
    "group": "Cam Sanders",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "kind": "news",
+     "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
+     "note": "Marked pulled in TP35's tracker sheet; pulled by Suncoast Sports",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3634,8 +3658,16 @@
    "q": "Harry Ford debut patch auto",
    "rank": 100,
    "group": "Harry Ford",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "kind": "news",
+     "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
+     "note": "Marked pulled in TP35's tracker sheet; pulled by East West Breaks",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4336,8 +4368,16 @@
    "q": "Kyle Backhus debut patch auto",
    "rank": 100,
    "group": "Kyle Backhus",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-09",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4705,8 +4745,16 @@
    "q": "Noah Schultz debut patch auto",
    "rank": 100,
    "group": "Noah Schultz",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-09",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5358,8 +5406,16 @@
    "q": "Tyler Samaniego debut patch auto",
    "rank": 100,
    "group": "Tyler Samaniego",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-09",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
