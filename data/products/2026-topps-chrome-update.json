@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-11T11:12:00Z",
- "summary": "26 of the 197 debut patches are known pulled. The biggest so far is Jac Caglianone's, pulled in Hong Kong by General Card Store; the latest include Andrew Painter, Harry Ford and Noah Schultz. None of the tracked SuperFractors, printing plates or low-numbered autos have surfaced yet.",
+ "lastScan": "2026-12-13T13:47:00Z",
+ "summary": "38 of the 197 debut patches are known pulled here; Breaking Analytics counts 53, so a few more are still unnamed. Jac Caglianone's remains the biggest, and Colson Montgomery's and Parker Messick's surfaced Dec 11-12. None of the tracked SuperFractors, printing plates or low-numbered autos have surfaced yet.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2529,8 +2529,16 @@
    "q": "Alex Freeland debut patch auto",
    "rank": 100,
    "group": "Alex Freeland",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -2816,8 +2824,16 @@
    "q": "Brice Matthews debut patch auto",
    "rank": 100,
    "group": "Brice Matthews",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -2974,8 +2990,16 @@
    "q": "Connelly Early debut patch auto",
    "rank": 100,
    "group": "Connelly Early",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3004,8 +3028,16 @@
    "q": "Carter Jensen debut patch auto",
    "rank": 100,
    "group": "Carter Jensen",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3049,8 +3081,16 @@
    "q": "Colson Montgomery debut patch auto",
    "rank": 19,
    "group": "Colson Montgomery",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -3124,8 +3164,16 @@
    "q": "Carson Ragsdale debut patch auto",
    "rank": 100,
    "group": "Carson Ragsdale",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3530,8 +3578,16 @@
    "q": "Cameron Foster debut patch auto",
    "rank": 100,
    "group": "Cameron Foster",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4133,8 +4189,16 @@
    "q": "Joel Peguero debut patch auto",
    "rank": 100,
    "group": "Joel Peguero",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4421,8 +4485,16 @@
    "q": "Kyle Karros debut patch auto",
    "rank": 100,
    "group": "Kyle Karros",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4873,8 +4945,16 @@
    "q": "Parker Messick debut patch auto",
    "rank": 18,
    "group": "Parker Messick",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -5429,8 +5509,16 @@
    "q": "Tyler Uberstine debut patch auto",
    "rank": 100,
    "group": "Tyler Uberstine",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5504,8 +5592,16 @@
    "q": "Wilber Dotel debut patch auto",
    "rank": 100,
    "group": "Wilber Dotel",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
+     "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
