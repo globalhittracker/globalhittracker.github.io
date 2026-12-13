@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-13T13:47:00Z",
- "summary": "34 of the 106 Prem1ere Patch autos are known pulled, including Caleb Williams and Drake Maye on release day. Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1. Nothing new has surfaced since Dec 5.",
+ "lastScan": "2026-12-13T21:00:00Z",
+ "summary": "35 of the 106 Prem1ere Patch autos are known pulled; the latest is Bo Nix's, pulled by 941 Sports Cards on Dec 12. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -4726,8 +4726,16 @@
    "q": "Bo Nix premiere patch auto",
    "rank": 5,
    "group": "Bo Nix",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "news",
+     "url": "https://binderiq.app/2026-topps-chrome-football",
+     "note": "Pulled by 941 Sports Cards; shown by TP35 Cards",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
