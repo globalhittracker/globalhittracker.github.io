@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-15T14:01:00Z",
- "summary": "66 of 197 MLB Debut Patch autos are known pulled, most recently Kevin McGonigle (pulled by Blez) and Mason Barnett. Jac Caglianone, Sal Stewart and JJ Wetherholt are out; Schlitt, Misiorowski and Chase Burns have not surfaced yet. New this scan: a Yordan Alvarez Clutch Gene SuperFractor and a Paul Skenes Chromatic Cornerstones Red /5.",
+ "lastScan": "2026-12-15T21:05:00Z",
+ "summary": "70 of 197 MLB Debut Patch autos are known pulled. Today alone brought Kevin McGonigle, Mason Barnett, Luis Curvelo, Andre Granillo, Justin Dean, Eduarniel Nunez and Petey Halpin (from a blaster). Schlitt, Misiorowski and Chase Burns have not surfaced yet; recent pulls also include a Yordan Alvarez Clutch Gene SuperFractor and a Paul Skenes Chromatic Cornerstones Red /5.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2598,8 +2598,16 @@
    "q": "Andre Granillo debut patch auto",
    "rank": 100,
    "group": "Andre Granillo",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132911826128249074",
+     "note": "Pulled by @VincentZaccaria, per TP35 on X (68/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4131,8 +4139,16 @@
    "q": "Justin Dean debut patch auto",
    "rank": 100,
    "group": "Justin Dean",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132912204181856574",
+     "note": "Pulled at Card Hobby (Hong Kong), per TP35 on X (69/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4876,8 +4892,16 @@
    "q": "Luis Curvelo debut patch auto",
    "rank": 100,
    "group": "Luis Curvelo",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132911463463612738",
+     "note": "Pulled at Ignition Sports Cards, per TP35 on X (67/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5260,8 +5284,16 @@
    "q": "Petey Halpin debut patch auto",
    "rank": 100,
    "group": "Petey Halpin",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132930083698389089",
+     "note": "Pulled from a blaster by u/JohnnyCars1982, per TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
