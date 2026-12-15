@@ -6,6 +6,14 @@ Followed by Claude for each scheduled scan (4 PM and midnight Eastern). The site
 1. Work in an up-to-date clone of `globalhittracker/globalhittracker.github.io` (`git pull --rebase` first, or a fresh `--depth 20` clone).
 2. Data lives in `data/products/<slug>.json`, one per product in `data/site.json` "products". See README.md for fields. Tier `rdpa` is each product's 1/1 patch-auto set: MLB Debut Patch Autographs (197) in baseball, 2023/2024 Prem1ere Patch Autographs (106) in football. `run` is the print run: 1 = 1/1, 4 = set of printing plates, 5/8/10 = serial-numbered. Only serial-numbered cards are tracked. Check each product's `lastScan` and focus on what has surfaced since then.
 
+## Browser pass first (when the Claude desktop app's built-in browser is reachable)
+The built-in browser is signed in to X and Instagram (read only: never like, follow, post or message). Load the `mcp__remote-devices__Claude_Browser__` tools with ToolSearch. If they can't reach the computer, say so in the run note and skip to Search.
+- X, baseball: open https://x.com/Tp35Cards and scroll the timeline back to the product's lastScan, collecting each post's text and status link (a small javascript_tool loop that scrolls and reads `article` elements works; keep each call under ~30 s). TP35 posts every debut patch as "NAME DEBUT PATCH ... n/197". Log each one on that player's rdpa hit with the post's status URL.
+- X, football: TP35 posts Prem1ere Patches as "NAME PREM1ERE PATCH ... n/106" (ignore /98, /105 and /270 counts, which are other years' sets).
+- X search (Latest tab): `"chrome update" (superfractor OR "1/1" OR "/5" OR "/10" OR plate) since:YYYY-MM-DD` and the same with "chrome football". Good accounts: @Time2Rip (posts eBay listings), @SportsCardInv, @Topps, @1of1cardspotter, @WeTheHobby, @breakanalytics.
+- Instagram: check @topps, @toppstouchdown, @toppsdugout and @tp35cards for posts since lastScan.
+- Check each post is this exact product, year and parallel before logging.
+
 ## Search (send independent searches together)
 3. Aggregate sources first:
    - Baseball: Breaking Analytics "has it been pulled" / "still out there" pages, Baseball America debut patch tracker, numbered.tech, SI/Yahoo debut patch tracker, TP35's posts.
