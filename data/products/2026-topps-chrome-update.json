@@ -8,7 +8,7 @@
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
  "lastScan": "2026-12-15T21:05:00Z",
- "summary": "70 of 197 MLB Debut Patch autos are known pulled. Today alone brought Kevin McGonigle, Mason Barnett, Luis Curvelo, Andre Granillo, Justin Dean, Eduarniel Nunez and Petey Halpin (from a blaster). Schlitt, Misiorowski and Chase Burns have not surfaced yet; recent pulls also include a Yordan Alvarez Clutch Gene SuperFractor and a Paul Skenes Chromatic Cornerstones Red /5.",
+ "summary": "71 of 197 MLB Debut Patch autos are known pulled. Today alone brought Kevin McGonigle, Mason Barnett, Luis Curvelo, Andre Granillo, Justin Dean, Eduarniel Nunez and Petey Halpin (from a blaster). Schlitt, Misiorowski and Chase Burns have not surfaced yet; recent pulls also include a Yordan Alvarez Clutch Gene SuperFractor and a Paul Skenes Chromatic Cornerstones Red /5.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -3695,8 +3695,16 @@
    "q": "Eduarniel Núñez debut patch auto",
    "rank": 100,
    "group": "Eduarniel Núñez",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132913816774361236",
+     "note": "Pulled by The Monster Card Shop, per TP35 on X (70/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
