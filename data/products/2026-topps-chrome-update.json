@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-15T03:28:00Z",
- "summary": "64 of the 197 debut patches are known pulled, including JJ Wetherholt, Sal Stewart, Jac Caglianone, Trey Yesavage and Colson Montgomery. Murakami's Alter Ego SuperFractor and McGonigle's and Derek Jeter's Glass Canvas SuperFractors have surfaced. The Murakami, McGonigle, Griffin, Misiorowski and Schlittler debut patches are still out there.",
+ "lastScan": "2026-12-15T14:01:00Z",
+ "summary": "66 of 197 MLB Debut Patch autos are known pulled, most recently Kevin McGonigle (pulled by Blez) and Mason Barnett. Jac Caglianone, Sal Stewart and JJ Wetherholt are out; Schlitt, Misiorowski and Chase Burns have not surfaced yet. New this scan: a Yordan Alvarez Clutch Gene SuperFractor and a Paul Skenes Chromatic Cornerstones Red /5.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -4793,8 +4793,16 @@
    "q": "Kevin McGonigle debut patch auto",
    "rank": 2,
    "group": "Kevin McGonigle",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132689088331546698",
+     "note": "Pulled by Blez, per TP35 on X (65/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -4943,8 +4951,16 @@
    "q": "Mason Barnett debut patch auto",
    "rank": 100,
    "group": "Mason Barnett",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132708348806283735",
+     "note": "Pulled by Gordi Breaks, per TP35 on X (66/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6226,6 +6242,20 @@
   }
  ],
  "pulls": [
+  {
+   "id": "skenes-cc-red5",
+   "card": "Paul Skenes Chromatic Cornerstones Red /5 (CC-15, 5/5)",
+   "source": "eBay listing via X (@scottd923)",
+   "url": "https://x.com/scottd923/status/2132711006442823734",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "alvarez-cg-sf",
+   "card": "Yordan Alvarez Clutch Gene SuperFractor 1/1 (CG-5)",
+   "source": "X (@tsubasa_hb)",
+   "url": "https://x.com/tsubasa_hb/status/2132738254369943877",
+   "date": "2026-12-15"
+  },
   {
    "id": "mm-91plate",
    "card": "Munetaka Murakami 1991 Topps Chrome Auto Printing Plate 1/1 (91CUA-MM), on eBay auction",
