@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-14T21:00:00Z",
- "summary": "38 of the 197 debut patches are known pulled here; Breaking Analytics counts 53, so a few more are still unnamed. Jac Caglianone's remains the biggest, and Colson Montgomery's and Parker Messick's surfaced Dec 11-12. Nothing new has been named since. None of the tracked SuperFractors, printing plates or low-numbered autos have surfaced yet.",
+ "lastScan": "2026-12-15T03:28:00Z",
+ "summary": "64 of the 197 debut patches are known pulled, including JJ Wetherholt, Sal Stewart, Jac Caglianone, Trey Yesavage and Colson Montgomery. Murakami's Alter Ego SuperFractor and McGonigle's and Derek Jeter's Glass Canvas SuperFractors have surfaced. The Murakami, McGonigle, Griffin, Misiorowski and Schlittler debut patches are still out there.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -139,8 +139,16 @@
    "q": "Munetaka Murakami alter ego superfractor",
    "rank": 1,
    "group": "Munetaka Murakami",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-13",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2132166159122276773",
+     "note": "Pulled from a Walmart mega box; posted by Sports Card Investor on X (photo: Joseph Harrison)",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "sf-mcgonigle",
@@ -265,8 +273,16 @@
    "q": "Kevin McGonigle glass canvas superfractor",
    "rank": 2,
    "group": "Kevin McGonigle",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2132513445631172836",
+     "note": "Posted by Sports Card Investor on X (photo: Ronnie Slater); now up for eBay auction",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "sf-griffin",
@@ -2267,8 +2283,16 @@
    "q": "Derek Jeter glass canvas superfractor",
    "rank": 4,
    "group": "Derek Jeter",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Time2Rip/status/2132599133173330372",
+     "note": "Listed on eBay for $10,000; spotted by Time2Rip on X",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "hxsf-ichiro",
@@ -2421,8 +2445,16 @@
    "q": "Stan Musial glass canvas superfractor",
    "rank": 15,
    "group": "Stan Musial",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Time2Rip/status/2132593143992524948",
+     "note": "Listed on eBay for $1,500; spotted by Time2Rip on X",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "gcsf-roberto-clemente",
@@ -2514,6 +2546,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/alex-carrillo/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Tp35Cards/status/2130491246648934783",
+     "note": "Listed on eBay; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -2536,6 +2575,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131869873068224521",
+     "note": "Pulled by nwsclive1 (Instagram); posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -2620,6 +2666,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130807139740312009",
+     "note": "Pulled by Fresh Wax Breaks; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -2643,6 +2696,13 @@
      "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
      "note": "Marked pulled in TP35's tracker sheet; surfaced on eBay",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Tp35Cards/status/2131219101746131269",
+     "note": "Surfaced on eBay (auction); posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -2665,6 +2725,13 @@
      "kind": "news",
      "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
      "note": "Marked pulled in TP35's tracker sheet; surfaced via jthallett2 on Instagram",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131178190299181177",
+     "note": "Pulled by jthallett2 (Instagram); posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -2718,6 +2785,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/carter-baumler/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130683348540362968",
+     "note": "Pulled by Super Vault; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -2832,6 +2906,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131843049936364006",
+     "note": "Pulled at Card Lounge NJ; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -2855,6 +2936,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130886079796699495",
+     "note": "Pulled by Swish Bats; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -2960,8 +3048,16 @@
    "q": "Carlos Cortes debut patch auto",
    "rank": 100,
    "group": "Carlos Cortes",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132614963147702517",
+     "note": "Pulled by Midnight Pulls; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -2997,6 +3093,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131349287124770884",
+     "note": "Pulled by Tombstone Rips; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -3035,6 +3138,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131443851554398594",
+     "note": "Pulled by Layton Sports Cards; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -3088,6 +3198,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131429139777192028",
+     "note": "Pulled by VIP Rips; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -3172,6 +3289,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131778464093290517",
+     "note": "Surfaced via @RyanLese; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -3224,6 +3348,13 @@
      "kind": "news",
      "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
      "note": "Marked pulled in TP35's tracker sheet; pulled by Suncoast Sports",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131128079451914683",
+     "note": "Pulled by Suncoast Sports Cards; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -3473,8 +3604,16 @@
    "q": "Drew Sommers debut patch auto",
    "rank": 100,
    "group": "Drew Sommers",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132674758567461127",
+     "note": "Pulled by North of 7 Cards; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3586,6 +3725,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-13",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131954805421879540",
+     "note": "Credited to Alfrdyo; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -3639,6 +3785,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130981501944709388",
+     "note": "Pulled by Suncoast Sports; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -3722,6 +3875,13 @@
      "url": "https://docs.google.com/spreadsheets/d/1l2JK2aof5zgaexIJ7L_TDywnIPKM7Cd_4wZnXXcAih4/edit?gid=1970949715#gid=1970949715",
      "note": "Marked pulled in TP35's tracker sheet; pulled by East West Breaks",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131127688845013027",
+     "note": "Pulled by East West Breaks; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -3737,8 +3897,16 @@
    "q": "Hayden Harris debut patch auto",
    "rank": 100,
    "group": "Hayden Harris",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132328077913149860",
+     "note": "Pulled by Filthbomb Jagger on eBay Live; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3782,8 +3950,16 @@
    "q": "Alex Hoppe debut patch auto",
    "rank": 100,
    "group": "Alex Hoppe",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-13",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131956822345195783",
+     "note": "Surfaced on Numbered app; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3865,6 +4041,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/juan-brito/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130786765724135683",
+     "note": "Pulled by jpobrienjr (Instagram); posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -3887,6 +4070,13 @@
      "kind": "news",
      "url": "https://www.baseballamerica.com/stories/250-players-who-might-have-mlb-debut-patches-in-2026-topps-chrome-update/",
      "note": "Listed as pulled on the Baseball America tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-05",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2129231405422895163",
+     "note": "Pulled by @bigbridealguy on Whatnot; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -3956,8 +4146,16 @@
    "q": "Josh Ekness debut patch auto",
    "rank": 100,
    "group": "Josh Ekness",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132438696591044738",
+     "note": "Credited to Alfrdyo; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4009,6 +4207,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130834731638165952",
+     "note": "Pulled at Break Point Cards; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4099,8 +4304,16 @@
    "q": "Jayden Murray debut patch auto",
    "rank": 100,
    "group": "Jayden Murray",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132647321498427496",
+     "note": "Pulled by North of 7 Cards; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4114,8 +4327,16 @@
    "q": "Jakob Marsee debut patch auto",
    "rank": 100,
    "group": "Jakob Marsee",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131221477844504826",
+     "note": "Pulled by Summer Breaks; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4197,6 +4418,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131439785302728925",
+     "note": "Pulled by Top Hobby Hits; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4250,6 +4478,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/jonathan-pintaro/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130747986195919258",
+     "note": "Pulled by Tombstone Rips; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4273,6 +4508,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130860369967231165",
+     "note": "Pulled by Mystery Breaks; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4296,6 +4538,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130982018704080916",
+     "note": "Pulled by Monster Card Shop; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4311,8 +4560,16 @@
    "q": "Joe Rock debut patch auto",
    "rank": 100,
    "group": "Joe Rock",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-13",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132170455620714575",
+     "note": "Pulled by VIP Rips; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4334,6 +4591,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130832975969272308",
+     "note": "Pulled at Badger Breaks shop; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4372,6 +4636,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "manual"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130797211386839090",
+     "note": "Reported by @findersweepersX; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4440,6 +4711,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130828939950174358",
+     "note": "Surfaced on Facebook; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4492,6 +4770,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131495359281299541",
+     "note": "Pulled by Collecting Dust; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -4636,6 +4921,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/maximo-acosta/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130786330967769223",
+     "note": "Pulled by RealBreaksLive; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4681,8 +4973,16 @@
    "q": "Mitch Farris debut patch auto",
    "rank": 100,
    "group": "Mitch Farris",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Tp35Cards",
+     "note": "Listed on eBay ($12.5K list price); posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4733,6 +5033,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/nathan-church/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130684764608942398",
+     "note": "Pulled by Z House; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -4824,6 +5131,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130805717900603402",
+     "note": "Pulled by The Ballers Bank; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -4953,6 +5267,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131861363496485345",
+     "note": "Pulled by Fresh Wax Hits; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "chase"
@@ -4968,8 +5289,16 @@
    "q": "PJ Poulin debut patch auto",
    "rank": 100,
    "group": "PJ Poulin",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131214594899431809",
+     "note": "Pulled by SI Collects; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5013,8 +5342,16 @@
    "q": "Riley Cornelio debut patch auto",
    "rank": 100,
    "group": "Riley Cornelio",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131545771984183676",
+     "note": "Pulled by BullpenLA (Instagram); posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5126,6 +5463,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/ryan-weiss/",
      "note": "Listed as pulled on the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-09",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130683864322363892",
+     "note": "Pulled by Kasir; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -5141,8 +5485,16 @@
    "q": "Ryan Ward debut patch auto",
    "rank": 100,
    "group": "Ryan Ward",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131348935729930317",
+     "note": "Pulled by Hunt Breaks; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5156,8 +5508,16 @@
    "q": "Sam Antonacci debut patch auto",
    "rank": 100,
    "group": "Sam Antonacci",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Tp35Cards/status/2131230259387211933",
+     "note": "Listed on eBay ($7K ask); posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5186,8 +5546,16 @@
    "q": "Shane Drohan debut patch auto",
    "rank": 100,
    "group": "Shane Drohan",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131348908051935443",
+     "note": "Pulled by Blez; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5216,8 +5584,16 @@
    "q": "Shinnosuke Ogasawara debut patch auto",
    "rank": 100,
    "group": "Shinnosuke Ogasawara",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131348954462011651",
+     "note": "Pulled by The Rip Syndicate; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5231,8 +5607,16 @@
    "q": "Sung-Mun Song debut patch auto",
    "rank": 100,
    "group": "Sung-Mun Song",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-15",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Tp35Cards/status/2132657813814222979",
+     "note": "Listed on eBay (auction); posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5246,8 +5630,16 @@
    "q": "Sal Stewart debut patch auto",
    "rank": 9,
    "group": "Sal Stewart",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131581251907936272",
+     "note": "Pulled by We The Hobby; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -5261,8 +5653,16 @@
    "q": "Daniel Susac debut patch auto",
    "rank": 100,
    "group": "Daniel Susac",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132286991056417037",
+     "note": "Pulled by We The Hobby; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5276,8 +5676,16 @@
    "q": "Travis Adams debut patch auto",
    "rank": 100,
    "group": "Travis Adams",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131495179399884858",
+     "note": "Pulled by Backyard Breaks; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5396,8 +5804,16 @@
    "q": "Troy Melton debut patch auto",
    "rank": 100,
    "group": "Troy Melton",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131432668474617930",
+     "note": "Pulled at Lewton's Sports Cards, Michigan; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5411,8 +5827,16 @@
    "q": "Trevor Martin debut patch auto",
    "rank": 100,
    "group": "Trevor Martin",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131222946152673668",
+     "note": "Pulled at MVP Sports Cards Brevard; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5456,8 +5880,16 @@
    "q": "Taylor Rashi debut patch auto",
    "rank": 100,
    "group": "Taylor Rashi",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132554830925255116",
+     "note": "Pulled by North of 7 Cards; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5471,8 +5903,16 @@
    "q": "Tyler Schweitzer debut patch auto",
    "rank": 100,
    "group": "Tyler Schweitzer",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131545618233606224",
+     "note": "Pulled by 528 Collectibles; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5493,6 +5933,13 @@
      "kind": "news",
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-10",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2130822539211407455",
+     "note": "Pulled by Wheelhouse Breaks; posted by TP35 on X",
      "by": "scan"
     }
    ],
@@ -5517,6 +5964,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131764087067496788",
+     "note": "Puller not yet named; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -5532,8 +5986,16 @@
    "q": "Trey Yesavage debut patch auto",
    "rank": 15,
    "group": "Trey Yesavage",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131180510877753365",
+     "note": "Pulled by a Reddit user from a retail box; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -5562,8 +6024,16 @@
    "q": "Will Banfield debut patch auto",
    "rank": 100,
    "group": "Will Banfield",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131564866573853038",
+     "note": "Pulled by Monster Card Shop; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5600,6 +6070,13 @@
      "url": "https://www.breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/still-out-there/",
      "note": "Listed as pulled on the Breaking Analytics debut patch tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-12",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131637854979637560",
+     "note": "Pulled by Pro Pack Breaks; posted by TP35 on X",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -5615,8 +6092,16 @@
    "q": "JJ Wetherholt debut patch auto",
    "rank": 4,
    "group": "JJ Wetherholt",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-11",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2131227859868057729",
+     "note": "Pulled by Backyard Baseball; posted by TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -5740,5 +6225,55 @@
    "sub": "other"
   }
  ],
- "pulls": []
+ "pulls": [
+  {
+   "id": "mm-91plate",
+   "card": "Munetaka Murakami 1991 Topps Chrome Auto Printing Plate 1/1 (91CUA-MM), on eBay auction",
+   "source": "X",
+   "url": "https://x.com/1of1cardspotter/status/2132651042022011100",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "stewart-paradox",
+   "card": "Sal Stewart Paradox SuperFractor 1/1 (PX-7), listed on eBay for $5,000",
+   "source": "X",
+   "url": "https://x.com/Time2Rip/status/2132633057555607814",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "yamamoto-sf",
+   "card": "Yoshinobu Yamamoto Base SuperFractor 1/1 (USC6)",
+   "source": "X",
+   "url": "https://x.com/Time2Rip/status/2131589696186917072",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "soto-celebracion",
+   "card": "Juan Soto Celebración SuperFractor 1/1 (CT-17), sold",
+   "source": "X",
+   "url": "https://x.com/Time2Rip/status/2131586567152251268",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "trammell-cla",
+   "card": "Alan Trammell Chrome Legend Auto SuperFractor 1/1 (CLA-AT), listed for $2,999",
+   "source": "X",
+   "url": "https://x.com/Time2Rip/status/2132597789511287022",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "jensen-sf",
+   "card": "Carter Jensen Base SuperFractor 1/1 (USC8), listed for $2,499",
+   "source": "X",
+   "url": "https://x.com/Time2Rip/status/2132598163601326121",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "delauter-celebracion",
+   "card": "Chase DeLauter Celebración SuperFractor 1/1 (CT-5)",
+   "source": "X",
+   "url": "https://x.com/megasigler/status/2131789014730514586",
+   "date": "2026-12-12"
+  }
+ ]
 }
