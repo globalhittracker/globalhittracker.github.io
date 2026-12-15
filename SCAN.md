@@ -1,6 +1,6 @@
 # How a scan works
 
-Followed by Claude for each scheduled scan (4 PM and midnight Eastern). The site is a static GitHub Pages site built from the JSON in `data/`.
+Followed by Claude for each scheduled scan (9 AM and 4 PM Eastern). The site is a static GitHub Pages site built from the JSON in `data/`.
 
 ## Setup
 1. Work in an up-to-date clone of `globalhittracker/globalhittracker.github.io` (`git pull --rebase` first, or a fresh `--depth 20` clone).
