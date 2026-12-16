@@ -9,7 +9,7 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-16T14:20:00Z",
+ "lastScan": "2026-12-16T21:02:00Z",
  "summary": "36 of the 106 Prem1ere Patch autos are known pulled; the latest is Bo Nix's, pulled by 941 Sports Cards on Dec 12. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
@@ -2117,8 +2117,16 @@
    "q": "Joe Burrow superfractor",
    "rank": 3,
    "group": "Joe Burrow",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "kind": "social",
+     "url": "https://x.com/PopWonSports/status/2133223696772829447",
+     "note": "Graded PSA 10 (card #57); puller not named, per Pop Won on X",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "bvasf-joe-burrow",

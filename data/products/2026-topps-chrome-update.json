@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-16T14:20:00Z",
- "summary": "73 of 197 MLB Debut Patch autos are known pulled. The biggest yet: Munetaka Murakami's, pulled by Blez Sports Cards the night after Blez hit Kevin McGonigle's; Andrew Morris followed this morning. Cam Schlittler, Jacob Misiorowski and Chase Burns have not surfaced. Sandy Koufax's Glass Canvas SuperFractor sold for $7,001 and Tarik Skubal's base SuperFractor is listed.",
+ "lastScan": "2026-12-16T21:02:00Z",
+ "summary": "73 of 197 MLB Debut Patch autos are known pulled. The biggest yet: Munetaka Murakami's, pulled by Blez Sports Cards the night after Blez hit Kevin McGonigle's; Andrew Morris followed this morning. Cam Schlittler, Jacob Misiorowski and Chase Burns have not surfaced. Sandy Koufax's Glass Canvas SuperFractor sold for $7,001 and Tarik Skubal's base SuperFractor is listed. New this afternoon: a Murakami & Ichiro Dual Auto Black /10, a Bryce Harper Clutch Gene SuperFractor and a Nick Kurtz Celebración SuperFractor.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -6314,6 +6314,27 @@
   }
  ],
  "pulls": [
+  {
+   "id": "murakami-ichiro-dual-black",
+   "card": "Munetaka Murakami & Ichiro Dual Auto Black /10 (DA-IM)",
+   "source": "eBay listing via X (@mlbcardspotter)",
+   "url": "https://x.com/mlbcardspotter/status/2133277771656819097",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "harper-cg-sf",
+   "card": "Bryce Harper Clutch Gene SuperFractor 1/1 (CG-10)",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2133273185198174536",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "kurtz-celebracion-sf",
+   "card": "Nick Kurtz Celebración SuperFractor 1/1 (CT-8)",
+   "source": "eBay auction via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2133220569462055074",
+   "date": "2026-12-16"
+  },
   {
    "id": "snell-sf-auto",
    "card": "Blake Snell Chrome Update Auto SuperFractor 1/1 (AC-BSE)",
