@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-15T21:05:00Z",
- "summary": "71 of 197 MLB Debut Patch autos are known pulled. Today alone brought Kevin McGonigle, Mason Barnett, Luis Curvelo, Andre Granillo, Justin Dean, Eduarniel Nunez and Petey Halpin (from a blaster). Schlitt, Misiorowski and Chase Burns have not surfaced yet; recent pulls also include a Yordan Alvarez Clutch Gene SuperFractor and a Paul Skenes Chromatic Cornerstones Red /5.",
+ "lastScan": "2026-12-16T14:20:00Z",
+ "summary": "73 of 197 MLB Debut Patch autos are known pulled. The biggest yet: Munetaka Murakami's, pulled by Blez Sports Cards the night after Blez hit Kevin McGonigle's; Andrew Morris followed this morning. Cam Schlittler, Jacob Misiorowski and Chase Burns have not surfaced. Sandy Koufax's Glass Canvas SuperFractor sold for $7,001 and Tarik Skubal's base SuperFractor is listed.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2003,8 +2003,16 @@
    "q": "Tarik Skubal superfractor",
    "rank": 9,
    "group": "Tarik Skubal",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Time2Rip/status/2133007050221510847",
+     "note": "Listed on eBay (USC198), price cut to $2,690, per Time 2 Rip on X",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "91sf-tarik-skubal",
@@ -2481,8 +2489,16 @@
    "q": "Sandy Koufax glass canvas superfractor",
    "rank": 17,
    "group": "Sandy Koufax",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "kind": "ebay-sold",
+     "url": "https://x.com/Time2Rip/status/2133007656583577623",
+     "note": "Sold on eBay for $7,001, per Time 2 Rip on X",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "dual-alonso-ripken",
@@ -2651,8 +2667,16 @@
    "q": "Andrew Morris debut patch auto",
    "rank": 100,
    "group": "Andrew Morris",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2133164787576246321",
+     "note": "Pulled by Going Twice, per TP35 on X (73/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5044,8 +5068,16 @@
    "q": "Munetaka Murakami debut patch auto",
    "rank": 1,
    "group": "Munetaka Murakami",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2132993787869970487",
+     "note": "Pulled by Blez Sports Cards, per TP35 on X (72/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -6282,6 +6314,13 @@
   }
  ],
  "pulls": [
+  {
+   "id": "snell-sf-auto",
+   "card": "Blake Snell Chrome Update Auto SuperFractor 1/1 (AC-BSE)",
+   "source": "eBay listing via X (@1of1cardspotter)",
+   "url": "https://x.com/1of1cardspotter/status/2133028731165802968",
+   "date": "2026-12-16"
+  },
   {
    "id": "skenes-cc-red5",
    "card": "Paul Skenes Chromatic Cornerstones Red /5 (CC-15, 5/5)",
