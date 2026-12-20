@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-17T14:50:00Z",
- "summary": "36 of the 106 Prem1ere Patch autos are known pulled; the latest is Bo Nix's, pulled by 941 Sports Cards on Dec 12. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-20T14:03:00Z",
+ "summary": "37 of the 106 Prem1ere Patch autos are known pulled; the latest is Brenton Strange's, listed on eBay Dec. 19. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -3919,8 +3919,16 @@
    "q": "Brenton Strange premiere patch auto",
    "rank": 100,
    "group": "Brenton Strange",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-19",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Tp35Cards/status/2134467000172986522",
+     "note": "Listed on eBay ($9.5K ask), per TP35 on X",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4970,6 +4978,13 @@
      "kind": "news",
      "url": "https://ripped.topps.com/2026-topps-chrome-football-biggest-pulls/",
      "note": "Pulled: LoveCard China, confirmed by Topps",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "ebay-sold",
+     "url": "https://x.com/SportsCardInv/status/2134121566422045063",
+     "note": "Unscratched redemption sold for $252K on Fanatics Collect, per Sports Card Investor",
      "by": "scan"
     }
    ],

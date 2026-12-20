@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-17T14:50:00Z",
- "summary": "81 of 197 MLB Debut Patch autos are known pulled, most recently Jake Palisch and Brian Van Belle. Munetaka Murakami's went to Blez Sports Cards on Dec. 15; Cam Schlittler, Jacob Misiorowski and Chase Burns have not surfaced. Recent 1/1s include a Colson Montgomery Carryover Rookie Debut Auto SuperFractor and a Murakami & Ichiro Dual Auto Black /10.",
+ "lastScan": "2026-12-20T14:03:00Z",
+ "summary": "84 of 197 MLB Debut Patch autos are known pulled, most recently Bubba Chandler (Suncoast Sports), Alec Gamboa and Rolddy Muñoz. Murakami and McGonigle's patches are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. New 1/1s include a Murakami Paradox SuperFractor, a McGonigle Minis SuperFractor from a blaster and a Jac Caglianone printing plate auto.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2840,8 +2840,16 @@
    "q": "Bubba Chandler debut patch auto",
    "rank": 17,
    "group": "Bubba Chandler",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-20",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2134515335873348056",
+     "note": "Pulled by Suncoast Sports, per TP35 on X (84/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -3042,6 +3050,13 @@
      "kind": "news",
      "url": "https://breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Pulled Dec. 18 by Gen One Collect, per the Breaking Analytics tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2133991624862744763",
+     "note": "Pulled by Generation One Collect, per TP35 on X (81/197)",
      "by": "scan"
     }
    ],
@@ -3373,6 +3388,13 @@
      "kind": "news",
      "url": "https://breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Pulled Dec. 17 by Card Case Breaks, per the Breaking Analytics tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2133725593502089558",
+     "note": "Pulled by Card Case Breaks, per TP35 on X (79/197)",
      "by": "scan"
     }
    ],
@@ -3826,8 +3848,16 @@
    "q": "Alec Gamboa debut patch auto",
    "rank": 100,
    "group": "Alec Gamboa",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-19",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2134474542655656377",
+     "note": "Pulled by Breakpoint Cards, per TP35 on X (83/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4264,6 +4294,13 @@
      "url": "https://breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Pulled Dec. 17 by Gen One Collect, per the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2133725470474588654",
+     "note": "Pulled by Generation One Collect, per TP35 on X (78/197)",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4527,6 +4564,13 @@
      "kind": "news",
      "url": "https://breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Pulled Dec. 18 by Philly Card Rips, per the Breaking Analytics tracker",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-18",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2133991471531594098",
+     "note": "Pulled by Philly Card Rips, per TP35 on X (80/197)",
      "by": "scan"
     }
    ],
@@ -5538,8 +5582,16 @@
    "q": "Rolddy Muñoz debut patch auto",
    "rank": 100,
    "group": "Rolddy Muñoz",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-19",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2134329364221218926",
+     "note": "Pulled by Blez, per TP35 on X (82/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6357,6 +6409,13 @@
      "url": "https://breakinganalytics.com/has-it-been-pulled/mlb-debut-patch/",
      "note": "Pulled Dec. 17 by We The Hobby, per the Breaking Analytics tracker",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-17",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2133620035167903758",
+     "note": "Pulled by We The Hobby, per TP35 on X (77/197)",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -6378,6 +6437,48 @@
   }
  ],
  "pulls": [
+  {
+   "id": "murakami-paradox-sf",
+   "card": "Munetaka Murakami Paradox SuperFractor 1/1",
+   "source": "X (@SportsCardInv)",
+   "url": "https://x.com/SportsCardInv/status/2134340486303224224",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "mcgonigle-minis-sf",
+   "card": "Kevin McGonigle Major League Minis SuperFractor 1/1 (from a blaster)",
+   "source": "X (@SportsCardInv)",
+   "url": "https://x.com/SportsCardInv/status/2134053600288465106",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "caglianone-plate-auto",
+   "card": "Jac Caglianone Yellow Printing Plate Auto 1/1",
+   "source": "eBay listing via X (@1of1cardspotter)",
+   "url": "https://x.com/1of1cardspotter/status/2134388796808372433",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "anthony-minis-sf",
+   "card": "Roman Anthony Major League Minis SuperFractor 1/1 (MM-10)",
+   "source": "eBay listing via X (@CardPurchaser)",
+   "url": "https://x.com/CardPurchaser/status/2134157363162824846",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "pca-asg-sf",
+   "card": "Pete Crow-Armstrong All-Star Game SuperFractor 1/1 (from a Walmart mega)",
+   "source": "X (@CollX_App)",
+   "url": "https://x.com/CollX_App/status/2134423534315118740",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "julio-paradox-sf",
+   "card": "Julio Rodríguez Paradox SuperFractor 1/1 (PX-27)",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2133968718996930825",
+   "date": "2026-12-18"
+  },
   {
    "id": "montgomery-crda-sf",
    "card": "Colson Montgomery Carryover Rookie Debut Auto SuperFractor 1/1 (CRDA-CM)",
