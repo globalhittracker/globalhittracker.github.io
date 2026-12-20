@@ -9,7 +9,7 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-20T14:03:00Z",
+ "lastScan": "2026-12-20T21:01:00Z",
  "summary": "37 of the 106 Prem1ere Patch autos are known pulled; the latest is Brenton Strange's, listed on eBay Dec. 19. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
@@ -3147,8 +3147,16 @@
    "q": "Jahmyr Gibbs superfractor",
    "rank": 14,
    "group": "Jahmyr Gibbs",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-20",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2134665127219933306",
+     "note": "Pulled from a free pack in a break by collector Chris Reynolds, per Sports Card Investor",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "bvasf-jahmyr-gibbs",
@@ -5696,6 +5704,13 @@
   }
  ],
  "pulls": [
+  {
+   "id": "jsn-gc-sf",
+   "card": "Jaxon Smith-Njigba Glass Canvas SuperFractor 1/1",
+   "source": "X (@SportsCardInv)",
+   "url": "https://x.com/SportsCardInv/status/2134702875565600882",
+   "date": "2026-12-20"
+  },
   {
    "id": "gs-stafford",
    "card": "Matthew Stafford NFL Honors Gold Shield Auto 1/1",
