@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-21T15:15:00Z",
- "summary": "85 of 197 MLB Debut Patch autos are known pulled, most recently Andrew Alvarez (Lil Pullman) and Bubba Chandler (Suncoast Sports). Murakami and McGonigle's patches are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. New 1/1s include a Kevin McGonigle Radiating Rookies Auto SuperFractor (Stryker Breaks), a Murakami Paradox SuperFractor, a McGonigle Minis SuperFractor from a blaster and a Jac Caglianone printing plate auto.",
+ "lastScan": "2026-12-21T21:59:00Z",
+ "summary": "87 of 197 MLB Debut Patch autos are known pulled. The latest big one: Chase Burns, pulled by Cellar Breaks on Dec. 21, a day after Juan Burgos and Andrew Alvarez. Murakami and McGonigle are also out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. Recent 1/1s include a Travis Bazzana SuperFractor auto and a Yoshinobu Yamamoto SuperFractor auto.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -3104,8 +3104,16 @@
    "q": "Chase Burns debut patch auto",
    "rank": 16,
    "group": "Chase Burns",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-21",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135112608890167591",
+     "note": "Pulled by Cellar Breaks, per TP35 on X (87/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -4113,8 +4121,16 @@
    "q": "Juan Burgos debut patch auto",
    "rank": 100,
    "group": "Juan Burgos",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-21",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135040262191579636",
+     "note": "Pulled by We The Hobby, per TP35 on X (86/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6453,6 +6469,27 @@
   }
  ],
  "pulls": [
+  {
+   "id": "bazzana-sf-auto",
+   "card": "Travis Bazzana SuperFractor Autograph 1/1",
+   "source": "X (@SportsCardInv), via IG/hangerboxheaven",
+   "url": "https://x.com/SportsCardInv/status/2135087912592998491",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "mcgonigle-iv-sf",
+   "card": "Kevin McGonigle Image Variation SuperFractor 1/1",
+   "source": "CollX listing via X (@CollX_App)",
+   "url": "https://x.com/CollX_App/status/2135090065101737991",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "yamamoto-sf-auto",
+   "card": "Yoshinobu Yamamoto SuperFractor Auto 1/1",
+   "source": "X (@PopWonSports), pulled in a Whatnot break",
+   "url": "https://x.com/PopWonSports/status/2135035602693193954",
+   "date": "2026-12-21"
+  },
   {
    "id": "skenes-cg-sf",
    "card": "Paul Skenes Clutch Gene SuperFractor 1/1 (CG-2)",
