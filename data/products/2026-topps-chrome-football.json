@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-21T21:59:00Z",
- "summary": "37 of the 106 Prem1ere Patch autos are known pulled; the latest is Brenton Strange's, listed on eBay Dec. 19. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-22T14:01:00Z",
+ "summary": "40 of the 106 Prem1ere Patch autos are known pulled; the latest are Lukas Van Ness (238 Cards), Chase Brown and Ja'Lynn Polk. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -3965,8 +3965,16 @@
    "q": "Chase Brown premiere patch auto",
    "rank": 100,
    "group": "Chase Brown",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-21",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135227118531334193",
+     "note": "Surfaced on the NUMBERED app, per TP35 on X (38/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4328,8 +4336,16 @@
    "q": "Lukas Van Ness premiere patch auto",
    "rank": 100,
    "group": "Lukas Van Ness",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-21",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135223137780285680",
+     "note": "Pulled by 238 Cards, per TP35 on X (37/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5137,8 +5153,16 @@
    "q": "Ja'Lynn Polk premiere patch auto",
    "rank": 100,
    "group": "Ja'Lynn Polk",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-21",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135227815515615492",
+     "note": "Surfaced on the NUMBERED app, per TP35 on X (39/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
