@@ -8,7 +8,7 @@
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
  "lastScan": "2026-12-22T14:01:00Z",
- "summary": "87 of 197 MLB Debut Patch autos are known pulled. The latest big one: Chase Burns, pulled by Cellar Breaks on Dec. 21, the same day Juan Burgos surfaced. Murakami and McGonigle are also out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. Murakami's base SuperFractor also surfaced (thevzvault on Whatnot), along with Ichiro's Helix and Nolan McLean's 1991 auto SuperFractors. Other recent 1/1s include a Travis Bazzana SuperFractor auto and a Yoshinobu Yamamoto SuperFractor auto.",
+ "summary": "91 of 197 MLB Debut Patch autos are known pulled. Newest: Jonah Tong, CJ Kayfus, Dylan Beavers and William Kempner, per NUMBERED reports. The biggest recent one: Chase Burns, pulled by Cellar Breaks on Dec. 21, the same day Juan Burgos surfaced. Murakami and McGonigle are also out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. Murakami's base SuperFractor also surfaced (thevzvault on Whatnot), along with Ichiro's Helix and Nolan McLean's 1991 auto SuperFractors. Other recent 1/1s include a Travis Bazzana SuperFractor auto and a Yoshinobu Yamamoto SuperFractor auto.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -3264,8 +3264,16 @@
    "q": "CJ Kayfus debut patch auto",
    "rank": 100,
    "group": "CJ Kayfus",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-22",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by The Pullpen",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3609,8 +3617,16 @@
    "q": "Dylan Beavers debut patch auto",
    "rank": 100,
    "group": "Dylan Beavers",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-22",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by Triple Diamond",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4846,8 +4862,16 @@
    "q": "Jonah Tong debut patch auto",
    "rank": 20,
    "group": "Jonah Tong",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-22",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by VIP Rips",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -6382,8 +6406,16 @@
    "q": "William Kempner debut patch auto",
    "rank": 100,
    "group": "William Kempner",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-22",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by SUNCOASTSPORTS",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
