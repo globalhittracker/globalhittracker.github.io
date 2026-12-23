@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-22T14:01:00Z",
- "summary": "91 of 197 MLB Debut Patch autos are known pulled. Newest: Jonah Tong, CJ Kayfus, Dylan Beavers and William Kempner, per NUMBERED reports. The biggest recent one: Chase Burns, pulled by Cellar Breaks on Dec. 21, the same day Juan Burgos surfaced. Murakami and McGonigle are also out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. Murakami's base SuperFractor also surfaced (thevzvault on Whatnot), along with Ichiro's Helix and Nolan McLean's 1991 auto SuperFractors. Other recent 1/1s include a Travis Bazzana SuperFractor auto and a Yoshinobu Yamamoto SuperFractor auto.",
+ "lastScan": "2026-12-23T18:07:00Z",
+ "summary": "93 of 197 MLB Debut Patch autos are known pulled. Newest: Samuel Basallo (Triple Diamond Breaks, Dec. 23), Coleman Crow, Dylan Beavers, William Kempner, CJ Kayfus and Jonah Tong. Chase Burns, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced, though Schlittler's Glass Canvas SuperFractor and a Griffin/Skenes/McCutchen triple auto SuperFractor just did.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -661,8 +661,16 @@
    "q": "Travis Bazzana rookie auto superfractor",
    "rank": 5,
    "group": "Travis Bazzana",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-22",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Time2Rip/status/2135401637166588094",
+     "note": "Pulled and listed on eBay (RA-TB), per Time 2 Rip",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "rared-bazzana",
@@ -871,8 +879,16 @@
    "q": "Cam Schlittler glass canvas superfractor",
    "rank": 7,
    "group": "Cam Schlittler",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-23",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2135775436906828158",
+     "note": "Pulled; photo via Lewis Rainey, per Sports Card Investor",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "rrsf-schlittler",
@@ -3272,6 +3288,13 @@
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by The Pullpen",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135413253035438300",
+     "note": "Pulled by The Pullpen, per TP35 on X (89/197)",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -3362,8 +3385,16 @@
    "q": "Coleman Crow debut patch auto",
    "rank": 100,
    "group": "Coleman Crow",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-22",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135586300350607429",
+     "note": "Pulled at dvy_collectibles, per TP35 on X (92/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3624,6 +3655,13 @@
      "kind": "news",
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by Triple Diamond",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135562026479153347",
+     "note": "Pulled by Triple Diamond Breaks, per TP35 on X (91/197)",
      "by": "scan"
     }
    ],
@@ -4870,6 +4908,13 @@
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by VIP Rips",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135400650804514995",
+     "note": "Pulled by VIP Rips, per TP35 on X (88/197)",
+     "by": "scan"
     }
    ],
    "sub": "chase"
@@ -5791,8 +5836,16 @@
    "q": "Samuel Basallo debut patch auto",
    "rank": 100,
    "group": "Samuel Basallo",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-23",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135782975077810312",
+     "note": "Pulled by Triple Diamond Breaks, per TP35 on X (93/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6414,6 +6467,13 @@
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by SUNCOASTSPORTS",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135483437393834120",
+     "note": "Pulled by Suncoast Sports, per TP35 on X (90/197)",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -6526,17 +6586,24 @@
  ],
  "pulls": [
   {
+   "id": "griffin-skenes-mccutchen-triple-sf",
+   "card": "Konnor Griffin / Paul Skenes / Andrew McCutchen Triple Auto SuperFractor 1/1 (TA-GSM)",
+   "source": "X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2135541931962978384",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "misiorowski-cc-sf",
+   "card": "Jacob Misiorowski Chromatic Cornerstones SuperFractor 1/1 (CC-20)",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2135451034185318692",
+   "date": "2026-12-22"
+  },
+  {
    "id": "trammell-red-auto",
    "card": "Alan Trammell Red Refractor Auto /5",
    "source": "X (@BomberBreaks)",
    "url": "https://x.com/BomberBreaks/status/2135213068254642408",
-   "date": "2026-12-21"
-  },
-  {
-   "id": "bazzana-sf-auto",
-   "card": "Travis Bazzana SuperFractor Autograph 1/1",
-   "source": "X (@SportsCardInv), via IG/hangerboxheaven",
-   "url": "https://x.com/SportsCardInv/status/2135087912592998491",
    "date": "2026-12-21"
   },
   {
