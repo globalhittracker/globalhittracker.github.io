@@ -132,6 +132,15 @@ def product_page(p):
         f'<tr><td>{E(x["card"])}</td><td>' + (f'<a href="{E(safe(x["url"]))}" rel="nofollow noopener" target="_blank">{E(x.get("source","link"))}</a>' if safe(x.get('url')) else E(x.get('source', ''))) +
         f'</td><td class="d">{E(fdate(x.get("date")))}</td></tr>' for x in pulls) or '<tr><td colspan="3" class="muted">Nothing yet.</td></tr>'
     last = p.get('lastScan', '')
+    ones = [h for h in p['hits'] if h.get('run', 1) == 1]
+    onesurf, onetot = sum(state(h) != 'open' for h in ones), len(ones)
+    rdsection = (f'''<section class="band" id="all-debut-patches" style="border-top:1px solid var(--line)"><div class="wrap">
+ <h2 style="font-size:30px;margin-bottom:6px">All {len(rdall)} {E(p.get("patchNoun","debut patches"))}</h2>
+ <p class="muted" style="margin:0 0 14px">{rdfound} known pulled. Sorted by team; the date links to the source.</p>
+ <label class="chk"><input type="checkbox" id="rdOnly"> Show pulled only</label>
+ <div class="scroll"><table class="rd stack" id="rdTable"><thead><tr><th>Player</th><th>Team</th><th>Card</th><th>Status</th><th>Seen</th></tr></thead><tbody>{rdrows}</tbody></table></div>
+</div></section>
+''' if rdall else '')
     body = f'''<main>
 <section class="band"><div class="wrap">
  <div class="top"><div>
@@ -140,7 +149,7 @@ def product_page(p):
   <p class="sub">{E(p["about"])}</p>
  </div><div class="stats">
   <div class="stat"><b>{surf}/{tot}</b><span>hits surfaced</span></div>
-  <div class="stat"><b>{rs}/{rt}</b><span>{E(p.get("patchShort","debut patches"))} pulled</span></div>
+  {f'<div class="stat"><b>{rs}/{rt}</b><span>{E(p.get("patchShort","debut patches"))} pulled</span></div>' if rt else f'<div class="stat"><b>{onesurf}/{onetot}</b><span>1/1s surfaced</span></div>'}
   <div class="stat"><b class="sm"><time datetime="{E(last)}" data-local>{E(fdate(last))}</time></b><span>last checked</span></div>
  </div></div>
  <div class="wall" id="wall" aria-label="Every tracked hit">{wall(p["hits"])}</div>
@@ -156,13 +165,7 @@ def product_page(p):
  <div class="grid" id="grid">{"".join(slab(h, p["searchPrefix"]) for h in hits)}</div>
  <p class="empty" id="noMatch" hidden>No cards match these filters.</p>
 </div></section>
-<section class="band" id="all-debut-patches" style="border-top:1px solid var(--line)"><div class="wrap">
- <h2 style="font-size:30px;margin-bottom:6px">All {len(rdall)} {E(p.get("patchNoun","debut patches"))}</h2>
- <p class="muted" style="margin:0 0 14px">{rdfound} known pulled. Sorted by team; the date links to the source.</p>
- <label class="chk"><input type="checkbox" id="rdOnly"> Show pulled only</label>
- <div class="scroll"><table class="rd stack" id="rdTable"><thead><tr><th>Player</th><th>Team</th><th>Card</th><th>Status</th><th>Seen</th></tr></thead><tbody>{rdrows}</tbody></table></div>
-</div></section>
-<section class="band" style="border-top:1px solid var(--line)"><div class="wrap two">
+{rdsection}<section class="band" style="border-top:1px solid var(--line)"><div class="wrap two">
  <div><h2>Other big pulls from this product</h2>
   <table class="stack"><thead><tr><th>Card</th><th>Source</th><th>Date</th></tr></thead><tbody>{prow}</tbody></table></div>
  <div><h2>How this page updates</h2>
@@ -170,8 +173,9 @@ def product_page(p):
   <p class="muted">Each card has one-tap searches so you can check for yourself.</p></div>
 </div></section>
 </main>'''
-    desc = f"Live tracker of which top hits from {p['name']} have been pulled: {surf} of {tot} tracked cards surfaced, including {rs} of {rt} {p.get('patchNoun','debut patch autos')}."
-    return page(f"{p['short']} pull tracker: debut patches & 1/1s | {site['name']}", desc, p['slug'] + '/', body)
+    desc = f"Live tracker of which top hits from {p['name']} have been pulled: {surf} of {tot} tracked cards surfaced" + (f", including {rs} of {rt} {p.get('patchNoun','debut patch autos')}." if rt else ", from 1/1 Gold Rainbow Foilboard and SuperFractor autos to Red /5 and Black /10.")
+    title = f"{p['short']} pull tracker: debut patches & 1/1s" if rt else f"{p['short']} pull tracker: 1/1s and low-numbered autos"
+    return page(f"{title} | {site['name']}", desc, p['slug'] + '/', body)
 
 def home(products):
     cards, feed = '', []
@@ -181,7 +185,7 @@ def home(products):
         cards += (f'<a class="prod" href="{E(p["slug"])}/"><span class="tag">{E(p["sport"])} · released {E(fdate(p["release"]))}</span>'
                   f'<h3>{E(p["name"])}</h3><div class="wall" aria-hidden="true">{wall(p["hits"], tag="i")}</div>'
                   f'<div class="meter"><i style="width:{pct}%"></i></div>'
-                  f'<span class="muted">{surf} of {tot} tracked hits surfaced · {rs} of {rt} {E(p.get("patchShort","debut patches"))} pulled</span></a>')
+                  f'<span class="muted">{surf} of {tot} tracked hits surfaced' + (f' · {rs} of {rt} {E(p.get("patchShort","debut patches"))} pulled' if rt else '') + '</span></a>')
         for h in p['hits']:
             for x in h.get('sightings', []):
                 feed.append((x.get('date', ''), f"{h['player']}: {h['card']}", p['short'], f"{p['slug']}/#{h['id']}", True))
