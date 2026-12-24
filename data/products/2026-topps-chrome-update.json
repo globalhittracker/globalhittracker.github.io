@@ -8,7 +8,7 @@
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
  "lastScan": "2026-12-23T18:07:00Z",
- "summary": "93 of 197 MLB Debut Patch autos are known pulled. Newest: Samuel Basallo (Triple Diamond Breaks, Dec. 23), Coleman Crow, Dylan Beavers, William Kempner, CJ Kayfus and Jonah Tong. Chase Burns, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced, though Schlittler's Glass Canvas SuperFractor and a Griffin/Skenes/McCutchen triple auto SuperFractor just did.",
+ "summary": "96 of 197 MLB Debut Patch autos are known pulled. Newest: George Valera, Luinder Avila and Nolan Hoffman (per NUMBERED reports), Samuel Basallo (Triple Diamond Breaks, Dec. 23), Coleman Crow, Dylan Beavers, William Kempner, CJ Kayfus and Jonah Tong. Chase Burns, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced, though Schlittler's Glass Canvas SuperFractor and a Griffin/Skenes/McCutchen triple auto SuperFractor just did.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -4033,8 +4033,16 @@
    "q": "George Valera debut patch auto",
    "rank": 100,
    "group": "George Valera",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-23",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by Bleacher Breaks",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5118,8 +5126,16 @@
    "q": "Luinder Avila debut patch auto",
    "rank": 100,
    "group": "Luinder Avila",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-23",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by VIP Rips",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5360,8 +5376,16 @@
    "q": "Nolan Hoffman debut patch auto",
    "rank": 100,
    "group": "Nolan Hoffman",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-23",
+     "kind": "news",
+     "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
+     "note": "Approved pull report on NUMBERED, pulled by VIP Rips",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
