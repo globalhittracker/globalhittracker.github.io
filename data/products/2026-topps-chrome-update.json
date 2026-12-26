@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-23T18:07:00Z",
- "summary": "96 of 197 MLB Debut Patch autos are known pulled. Newest: George Valera, Luinder Avila and Nolan Hoffman (per NUMBERED reports), Samuel Basallo (Triple Diamond Breaks, Dec. 23), Coleman Crow, Dylan Beavers, William Kempner, CJ Kayfus and Jonah Tong. Chase Burns, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced, though Schlittler's Glass Canvas SuperFractor and a Griffin/Skenes/McCutchen triple auto SuperFractor just did.",
+ "lastScan": "2026-12-26T00:47:00Z",
+ "summary": "100 of 197 MLB Debut Patch autos are known pulled, crossing the halfway mark on Christmas Day with Ryan Watson and Dom Hamel. Also new: Connor Prielipp and Christian Roa. Chase Burns, Samuel Basallo, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. Ken Griffey Jr.'s Alter Ego SuperFractor turned up in a blaster.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2389,8 +2389,16 @@
    "q": "Ken Griffey Jr. alter ego superfractor",
    "rank": 7,
    "group": "Ken Griffey Jr.",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-24",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2136197724211118284",
+     "note": "Pulled (reportedly from a $39.99 blaster); photo via Grand Slam Collectibles, per Sports Card Investor",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "gcsf-ken-griffey-jr",
@@ -3453,8 +3461,16 @@
    "q": "Christian Roa debut patch auto",
    "rank": 100,
    "group": "Christian Roa",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-24",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136301961876308317",
+     "note": "Pulled by Swish Bats, per TP35 on X (98/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3769,8 +3785,16 @@
    "q": "Dom Hamel debut patch auto",
    "rank": 100,
    "group": "Dom Hamel",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-25",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136544481646104978",
+     "note": "Listed on eBay, per TP35 on X (100/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4040,6 +4064,13 @@
      "kind": "news",
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by Bleacher Breaks",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135910971440775584",
+     "note": "Pulled by Bleacher Bats, per TP35 on X (96/197)",
      "by": "scan"
     }
    ],
@@ -5134,6 +5165,13 @@
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by VIP Rips",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135890210726752733",
+     "note": "Pulled by VIP Rips, per TP35 on X (95/197)",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -5384,6 +5422,13 @@
      "url": "https://numbered.tech/guides/2026-topps-chrome-update-debut-patches/",
      "note": "Approved pull report on NUMBERED, pulled by VIP Rips",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135819447042809921",
+     "note": "Pulled by VIP Rips, per TP35 on X (94/197)",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -5633,8 +5678,16 @@
    "q": "Connor Prielipp debut patch auto",
    "rank": 100,
    "group": "Connor Prielipp",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-24",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136238270333980829",
+     "note": "Pulled by Treasure Bay Breaks, per TP35 on X (97/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6354,8 +6407,16 @@
    "q": "Ryan Watson debut patch auto",
    "rank": 100,
    "group": "Ryan Watson",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-25",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136533111429071117",
+     "note": "Surfaced on the NUMBERED app, per TP35 on X (99/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6609,6 +6670,20 @@
   }
  ],
  "pulls": [
+  {
+   "id": "pca-paradox-sf",
+   "card": "Pete Crow-Armstrong Paradox SuperFractor 1/1 (PX-21)",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2136503967219912945",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "mcgonigle-cyan-plate-auto",
+   "card": "Kevin McGonigle Cyan Printing Plate Auto 1/1",
+   "source": "eBay listing via X (@1of1cardspotter)",
+   "url": "https://x.com/1of1cardspotter/status/2136274922460594276",
+   "date": "2026-12-24"
+  },
   {
    "id": "griffin-skenes-mccutchen-triple-sf",
    "card": "Konnor Griffin / Paul Skenes / Andrew McCutchen Triple Auto SuperFractor 1/1 (TA-GSM)",

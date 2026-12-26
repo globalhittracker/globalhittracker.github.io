@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-23T18:07:00Z",
- "summary": "40 of the 106 Prem1ere Patch autos are known pulled; the latest are Lukas Van Ness (238 Cards), Chase Brown and Ja'Lynn Polk. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-26T00:47:00Z",
+ "summary": "43 of the 106 Prem1ere Patch autos are known pulled; the latest are Bijan Robinson (Lil Pullman, Christmas Day), Parker Washington and Sam LaPorta. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -2475,8 +2475,16 @@
    "q": "Drake Maye superfractor",
    "rank": 7,
    "group": "Drake Maye",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-23",
+     "kind": "social",
+     "url": "https://x.com/SportsCardInv/status/2136514812461150664",
+     "note": "Pulled from a Chrome Football mega box (reported as a SuperFractor; set not named), per Sports Card Investor",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "bvasf-drake-maye",
@@ -3912,8 +3920,16 @@
    "q": "Bijan Robinson premiere patch auto",
    "rank": 12,
    "group": "Bijan Robinson",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-25",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136530611712020846",
+     "note": "Pulled by Lil Pullman, per TP35 on X (42/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -4435,8 +4451,16 @@
    "q": "Parker Washington premiere patch auto",
    "rank": 100,
    "group": "Parker Washington",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-25",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136539367820742780",
+     "note": "Pulled by joep728 on IG, per TP35 on X (43/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -4495,8 +4519,16 @@
    "q": "Sam LaPorta premiere patch auto",
    "rank": 19,
    "group": "Sam LaPorta",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-21",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2135231332284551461",
+     "note": "Pulled by BreaksCenter, per TP35 on X (41/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
