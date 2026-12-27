@@ -7,7 +7,7 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-26T00:47:00Z",
+ "lastScan": "2026-12-27T14:19:00Z",
  "summary": "100 of 197 MLB Debut Patch autos are known pulled, crossing the halfway mark on Christmas Day with Ryan Watson and Dom Hamel. Also new: Connor Prielipp and Christian Roa. Chase Burns, Samuel Basallo, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced. Ken Griffey Jr.'s Alter Ego SuperFractor turned up in a blaster.",
  "tiers": {
   "rdpa": "Debut patches",
@@ -6670,6 +6670,20 @@
   }
  ],
  "pulls": [
+  {
+   "id": "okamoto-sf",
+   "card": "Kazuma Okamoto SuperFractor 1/1",
+   "source": "X (@jin_ot), pulled by VIP Rips on Fanatics Live",
+   "url": "https://x.com/jin_ot/status/2137040578554872151",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "skenes-mclean-clemens-triple-5",
+   "card": "Paul Skenes / Nolan McLean / Roger Clemens Triple Auto /5",
+   "source": "X (@HawkPredict)",
+   "url": "https://x.com/HawkPredict/status/2136912940960031122",
+   "date": "2026-12-26"
+  },
   {
    "id": "pca-paradox-sf",
    "card": "Pete Crow-Armstrong Paradox SuperFractor 1/1 (PX-21)",

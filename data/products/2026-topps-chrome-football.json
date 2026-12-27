@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-26T00:47:00Z",
- "summary": "43 of the 106 Prem1ere Patch autos are known pulled; the latest are Bijan Robinson (Lil Pullman, Christmas Day), Parker Washington and Sam LaPorta. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-27T14:19:00Z",
+ "summary": "44 of the 106 Prem1ere Patch autos are known pulled; the latest is C.J. Stroud's, pulled by Swish Breaks late on Christmas Day, after Bijan Robinson and Parker Washington. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -4019,8 +4019,16 @@
    "q": "C.J. Stroud premiere patch auto",
    "rank": 11,
    "group": "C.J. Stroud",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-25",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2136705782221787288",
+     "note": "Pulled by Swish Breaks, per TP35 on X (44/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {
@@ -5760,6 +5768,20 @@
   }
  ],
  "pulls": [
+  {
+   "id": "allen-2018-var-sf",
+   "card": "Josh Allen 2018-design Variation SuperFractor 1/1 (from a Target box)",
+   "source": "X (@SportsCardInv)",
+   "url": "https://x.com/SportsCardInv/status/2136997999725154706",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "mccoy-rc-auto-sf",
+   "card": "Jermod McCoy Rookie Auto SuperFractor 1/1",
+   "source": "eBay listing via X (@1of1cardspotter)",
+   "url": "https://x.com/1of1cardspotter/status/2136909719755214988",
+   "date": "2026-12-26"
+  },
   {
    "id": "jsn-gc-sf",
    "card": "Jaxon Smith-Njigba Glass Canvas SuperFractor 1/1",
