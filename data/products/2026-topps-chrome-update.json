@@ -297,6 +297,13 @@
      "url": "https://x.com/SportsCardInv/status/2132513445631172836",
      "note": "Posted by Sports Card Investor on X (photo: Ronnie Slater); now up for eBay auction",
      "by": "scan"
+    },
+    {
+     "date": "2026-12-27",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Time2Rip/status/2137310880392221084",
+     "note": "Listed on eBay for $20,000 (GC-18), per Time 2 Rip",
+     "by": "scan"
     }
    ]
   },
@@ -4087,8 +4094,16 @@
    "q": "Hunter Barco debut patch auto",
    "rank": 100,
    "group": "Hunter Barco",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-27",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137350485875052696",
+     "note": "Listed on eBay, per TP35 on X (104/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
