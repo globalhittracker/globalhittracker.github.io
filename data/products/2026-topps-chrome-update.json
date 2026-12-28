@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-27T21:59:00Z",
- "summary": "102 of 197 MLB Debut Patch autos are known pulled. Newest: Kyle Teel (Break Point Cards) and Jack Anderson (Swish Breaks); Ryan Watson and Dom Hamel took the count past halfway on Christmas Day. Chase Burns, Samuel Basallo, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced.",
+ "lastScan": "2026-12-28T14:02:00Z",
+ "summary": "105 of 197 MLB Debut Patch autos are known pulled. Newest: Chase DeLauter (sunsetcollectibles7), Brendan Beck (the first Yankees patch), Hunter Barco, Kyle Teel and Jack Anderson. Only the Cubs have yet to see a debut patch. Chase Burns, Samuel Basallo, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2588,8 +2588,16 @@
    "q": "Jeter Rivera Posada triple auto superfractor",
    "rank": 21,
    "group": "Mariano Rivera",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-27",
+     "kind": "social",
+     "url": "https://x.com/Time2Rip/status/2137310097294635133",
+     "note": "Pulled; Triple Autographs SuperFractor 1/1, per Time 2 Rip",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "rdpa-andrew-alvarez",
@@ -4907,18 +4915,26 @@
    "sub": "other"
   },
   {
-   "id": "rdpa-jayvien-sandridge",
-   "player": "Jayvien Sandridge",
+   "id": "rdpa-brendan-beck",
+   "player": "Brendan Beck",
    "team": "New York Yankees",
    "tier": "rdpa",
    "card": "MLB Debut Patch Autograph",
-   "code": "RDPA-JS",
+   "code": "RDPA-BB",
    "run": 1,
-   "q": "Jayvien Sandridge debut patch auto",
+   "q": "Brendan Beck debut patch auto",
    "rank": 100,
-   "group": "Jayvien Sandridge",
-   "copiesSeen": 0,
-   "sightings": [],
+   "group": "Brendan Beck",
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-27",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137350174628331898",
+     "note": "Pulled by @t_flynn0, per TP35 on X (103/197); first Yankees debut patch",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -5578,18 +5594,26 @@
    "sub": "other"
   },
   {
-   "id": "rdpa-peyton-pallette",
-   "player": "Peyton Pallette",
+   "id": "rdpa-chase-delauter",
+   "player": "Chase DeLauter",
    "team": "Cleveland Guardians",
    "tier": "rdpa",
    "card": "MLB Debut Patch Autograph",
-   "code": "RDPA-PE",
+   "code": "RDPA-CDL",
    "run": 1,
-   "q": "Peyton Pallette debut patch auto",
+   "q": "Chase DeLauter debut patch auto",
    "rank": 100,
-   "group": "Peyton Pallette",
-   "copiesSeen": 0,
-   "sightings": [],
+   "group": "Chase DeLauter",
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-27",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137377656878297292",
+     "note": "Pulled by sunsetcollectibles7 on IG, per TP35 on X (105/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6701,6 +6725,34 @@
   }
  ],
  "pulls": [
+  {
+   "id": "mclean-cg-sf",
+   "card": "Nolan McLean Clutch Gene SuperFractor 1/1 (CG-24)",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2137384944901247442",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "trout-vlad-ptp-sf",
+   "card": "Mike Trout & Vladimir Guerrero Past to Present SuperFractor 1/1",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2137385148836676060",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "yamamoto-91-sf",
+   "card": "Yoshinobu Yamamoto 1991 Topps Chrome Auto SuperFractor 1/1",
+   "source": "eBay auction via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2137309179526475990",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "wetherholt-minis-sf",
+   "card": "JJ Wetherholt Major League Minis SuperFractor 1/1",
+   "source": "eBay listing via X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2137309748651508035",
+   "date": "2026-12-27"
+  },
   {
    "id": "okamoto-sf",
    "card": "Kazuma Okamoto SuperFractor 1/1",

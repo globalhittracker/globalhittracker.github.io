@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-27T21:59:00Z",
- "summary": "45 of the 106 Prem1ere Patch autos are known pulled; the latest are Jaxon Smith-Njigba's (pulled on Christmas, posted Dec. 27) and C.J. Stroud's (Swish Breaks).J. Stroud's, pulled by Swish Breaks late on Christmas Day, after Bijan Robinson and Parker Washington. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-28T14:02:00Z",
+ "summary": "46 of the 106 Prem1ere Patch autos are known pulled; the latest are Bucky Irving's (u/Biggedelt), Jaxon Smith-Njigba's and C.J. Stroud's. 27) and C.J. Stroud's (Swish Breaks).J. Stroud's, pulled by Swish Breaks late on Christmas Day, after Bijan Robinson and Parker Washington. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -4784,8 +4784,16 @@
    "q": "Bucky Irving premiere patch auto",
    "rank": 100,
    "group": "Bucky Irving",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-27",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137379463667106180",
+     "note": "Pulled by u/Biggedelt on Reddit, per TP35 on X (46/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
