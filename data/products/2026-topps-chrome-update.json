@@ -4578,7 +4578,7 @@
   {
    "id": "rdpa-jack-little",
    "player": "Jack Little",
-   "team": "Los Angeles Dodgers",
+   "team": "Detroit Tigers",
    "tier": "rdpa",
    "card": "MLB Debut Patch Autograph",
    "code": "RDPA-JL",
@@ -5852,21 +5852,6 @@
    "sub": "other"
   },
   {
-   "id": "rdpa-robinson-pina",
-   "player": "Robinson Piña",
-   "team": "Miami Marlins",
-   "tier": "rdpa",
-   "card": "MLB Debut Patch Autograph",
-   "code": "RDPA-RP",
-   "run": 1,
-   "q": "Robinson Piña debut patch auto",
-   "rank": 100,
-   "group": "Robinson Piña",
-   "copiesSeen": 0,
-   "sightings": [],
-   "sub": "other"
-  },
-  {
    "id": "rdpa-ryan-ritter",
    "player": "Ryan Ritter",
    "team": "Colorado Rockies",
@@ -6149,24 +6134,9 @@
    "sub": "chase"
   },
   {
-   "id": "rdpa-tyler-davis",
-   "player": "Tyler Davis",
-   "team": "Chicago White Sox",
-   "tier": "rdpa",
-   "card": "MLB Debut Patch Autograph",
-   "code": "RDPA-TD",
-   "run": 1,
-   "q": "Tyler Davis debut patch auto",
-   "rank": 100,
-   "group": "Tyler Davis",
-   "copiesSeen": 0,
-   "sightings": [],
-   "sub": "other"
-  },
-  {
    "id": "rdpa-tristin-english",
    "player": "Tristin English",
-   "team": "Arizona Diamondbacks",
+   "team": "Houston Astros",
    "tier": "rdpa",
    "card": "MLB Debut Patch Autograph",
    "code": "RDPA-TE",
@@ -6719,6 +6689,36 @@
    "q": "Zach Maxwell debut patch auto",
    "rank": 100,
    "group": "Zach Maxwell",
+   "copiesSeen": 0,
+   "sightings": [],
+   "sub": "other"
+  },
+  {
+   "id": "rdpa-peyton-pallette",
+   "player": "Peyton Pallette",
+   "team": "Cleveland Guardians",
+   "tier": "rdpa",
+   "card": "MLB Debut Patch Autograph",
+   "code": "RDPA-PE",
+   "run": 1,
+   "q": "Peyton Pallette debut patch",
+   "rank": 100,
+   "group": "Peyton Pallette",
+   "copiesSeen": 0,
+   "sightings": [],
+   "sub": "other"
+  },
+  {
+   "id": "rdpa-jayvien-sandridge",
+   "player": "Jayvien Sandridge",
+   "team": "New York Yankees",
+   "tier": "rdpa",
+   "card": "MLB Debut Patch Autograph",
+   "code": "RDPA-JS",
+   "run": 1,
+   "q": "Jayvien Sandridge debut patch",
+   "rank": 100,
+   "group": "Jayvien Sandridge",
    "copiesSeen": 0,
    "sightings": [],
    "sub": "other"
