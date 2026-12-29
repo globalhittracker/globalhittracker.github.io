@@ -9,8 +9,8 @@
  "searchPrefix": "2026 Topps Chrome Football",
  "patchNoun": "Prem1ere Patch autos",
  "patchShort": "Prem1ere Patches",
- "lastScan": "2026-12-28T14:02:00Z",
- "summary": "46 of the 106 Prem1ere Patch autos are known pulled; the latest are Bucky Irving's (u/Biggedelt), Jaxon Smith-Njigba's and C.J. Stroud's. 27) and C.J. Stroud's (Swish Breaks).J. Stroud's, pulled by Swish Breaks late on Christmas Day, after Bijan Robinson and Parker Washington. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
+ "lastScan": "2026-12-29T00:43:00Z",
+ "summary": "47 of the 106 Prem1ere Patch autos are known pulled; the latest are Zay Flowers's (TikTok break), Bucky Irving's and Jaxon Smith-Njigba's.J. Stroud's. 27) and C.J. Stroud's (Swish Breaks).J. Stroud's, pulled by Swish Breaks late on Christmas Day, after Bijan Robinson and Parker Washington. Drake Maye's sold for $252K on Fanatics Collect. Caleb Williams and Drake Maye went on release day, and Fernando Mendoza's 1/1 rookie SuperFractor auto and a Red /5 rookie auto have both surfaced, along with Matthew Stafford's Gold Shield auto 1/1.",
  "tiers": {
   "rdpa": "Prem1ere Patches",
   "rookie": "2026 rookies",
@@ -2349,8 +2349,16 @@
    "q": "Caleb Williams superfractor",
    "rank": 6,
    "group": "Caleb Williams",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-28",
+     "kind": "social",
+     "url": "https://x.com/PSAcard/status/2137654825462505569",
+     "note": "Graded PSA 10, per PSA on X",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "bvasf-caleb-williams",
@@ -4671,8 +4679,16 @@
    "q": "Zay Flowers premiere patch auto",
    "rank": 20,
    "group": "Zay Flowers",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-28",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137590640296751538",
+     "note": "Pulled by Livewirecollectiblesllc on TikTok, per TP35 on X (47/106)",
+     "by": "scan"
+    }
+   ],
    "sub": "chase"
   },
   {

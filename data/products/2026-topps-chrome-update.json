@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-28T14:02:00Z",
- "summary": "105 of 197 MLB Debut Patch autos are known pulled. Newest: Chase DeLauter (sunsetcollectibles7), Brendan Beck (the first Yankees patch), Hunter Barco, Kyle Teel and Jack Anderson. Only the Cubs have yet to see a debut patch. Chase Burns, Samuel Basallo, Murakami and McGonigle are out; Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced.",
+ "lastScan": "2026-12-29T00:43:00Z",
+ "summary": "108 of 197 MLB Debut Patch autos are known pulled. Newest: Walbert Ureña (The Pullpen), Cole Young (Blez) and Dugan Darnell, a day after Chase DeLauter and Brendan Beck. Only the Cubs have yet to see a debut patch. Cam Schlittler, Jacob Misiorowski, Konnor Griffin and Roman Anthony have not surfaced, though a Schlittler rookie auto printing plate just did.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -3649,8 +3649,16 @@
    "q": "Cole Young debut patch auto",
    "rank": 100,
    "group": "Cole Young",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-28",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137591029087826361",
+     "note": "Pulled by Blez, per TP35 on X (107/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3709,8 +3717,16 @@
    "q": "Dugan Darnell debut patch auto",
    "rank": 100,
    "group": "Dugan Darnell",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-28",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137590747012739497",
+     "note": "Listed on eBay, per TP35 on X (106/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6614,8 +6630,16 @@
    "q": "Walbert Ureña debut patch auto",
    "rank": 100,
    "group": "Walbert Ureña",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-28",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2137591574012088763",
+     "note": "Pulled by The Pullpen, per TP35 on X (108/197)",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6725,6 +6749,13 @@
   }
  ],
  "pulls": [
+  {
+   "id": "schlittler-plate-auto",
+   "card": "Cam Schlittler Rookie Auto Printing Plate 1/1",
+   "source": "X (@SlabtownCollect), from a hobby box",
+   "url": "https://x.com/SlabtownCollect/status/2137689459672109083",
+   "date": "2026-12-28"
+  },
   {
    "id": "mclean-cg-sf",
    "card": "Nolan McLean Clutch Gene SuperFractor 1/1 (CG-24)",
