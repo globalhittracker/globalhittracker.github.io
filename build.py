@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 E = lambda s: html.escape(str(s if s is not None else ''), quote=True)
 site = json.load(open(os.path.join(ROOT, 'data/site.json')))
 KIND = {'ebay-listed': 'eBay listing', 'ebay-sold': 'eBay sale', 'social': 'Social post', 'news': 'Report'}
-TIER_ORDER = {'rdpa': 0, 'rookie': 1, 'star': 2, 'hof': 3}
+TIER_ORDER = {'rdpa': 0, 'rookie': 1, 'star': 2, 'hof': 3, 'logo': -1}
 
 def safe(u):
     return u if isinstance(u, str) and u.startswith('https://') else ''
