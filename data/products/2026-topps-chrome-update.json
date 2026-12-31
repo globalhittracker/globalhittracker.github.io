@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-30T03:20:00Z",
- "summary": "113 of 197 MLB Debut Patch Autographs have surfaced. Today brought Elmer Rodriguez, Brandon Sproat and Matt Pushard, plus Colby Thomas and Brady House overnight. A Juan Soto base SuperFractor 1/1 is listed on eBay, and new 1/1s include Jac Caglianone's Clutch Gene SuperFractor and a McGonigle/Cabrera dual auto.",
+ "lastScan": "2026-12-31T00:40:00Z",
+ "summary": "113 of 197 MLB Debut Patch Autographs have surfaced. Today brought Elmer Rodriguez, Brandon Sproat and Matt Pushard, plus Colby Thomas and Brady House overnight. Shohei Ohtani's base SuperFractor 1/1 surfaced December 30, and Tatsuya Imai's base SuperFractor is listed on eBay.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -1672,8 +1672,16 @@
    "q": "Shohei Ohtani superfractor",
    "rank": 1,
    "group": "Shohei Ohtani",
-   "copiesSeen": 0,
-   "sightings": []
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-30",
+     "kind": "social",
+     "url": "https://x.com/Time2Rip/status/2138376516547551309",
+     "note": "X (@Time2Rip, spotted by Sports Card Investor): USC88 SuperFractor 1/1 pulled",
+     "by": "scan"
+    }
+   ]
   },
   {
    "id": "91sf-shohei-ohtani",
@@ -6797,6 +6805,20 @@
   }
  ],
  "pulls": [
+  {
+   "id": "cole-young-rookies-sf",
+   "card": "Cole Young rookie SuperFractor 1/1, pulled by Blez Sports Cards a day after his debut patch",
+   "source": "X (@jin_ot)",
+   "url": "https://x.com/jin_ot/status/2138337059484172605",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "imai-base-sf",
+   "card": "Tatsuya Imai Base SuperFractor 1/1 (USC82), listed on eBay",
+   "source": "X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2138377766794096656",
+   "date": "2026-12-30"
+  },
   {
    "id": "mcgonigle-cabrera-dual-1of1",
    "card": "Kevin McGonigle & Miguel Cabrera Dual Auto 1/1, on eBay auction",
