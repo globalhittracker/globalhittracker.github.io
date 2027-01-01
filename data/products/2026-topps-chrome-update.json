@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2027-01-01T18:20:00Z",
- "summary": "115 of 197 MLB Debut Patch Autographs have surfaced. The newest are Andrew Hoffmann (pulled by Katy Card Breaks) and Eduardo Rivera (sold on eBay). Shohei Ohtani's base SuperFractor surfaced December 30, and Hao-Yu Lee's rookie auto SuperFractor is listed at $45,000.",
+ "lastScan": "2027-01-01T21:10:00Z",
+ "summary": "116 of 197 MLB Debut Patch Autographs have surfaced. The newest is All-Star Tristan Peters (pulled by BBQ Breaks), after Andrew Hoffmann and Eduardo Rivera. Shohei Ohtani's base SuperFractor surfaced December 30, and Hao-Yu Lee's rookie auto SuperFractor is listed at $45,000.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -2747,6 +2747,13 @@
      "url": "https://x.com/GoldenBfloSprts/status/2138643581065982173",
      "note": "X (@GoldenBfloSprts): 1/1 redemption pulled by Katy Card Breaks",
      "by": "scan"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2139065098815840632",
+     "note": "X (TP35): pulled by Katy Card Breaks, 114/197",
+     "by": "scan"
     }
    ],
    "sub": "other"
@@ -4015,6 +4022,13 @@
      "kind": "ebay-sold",
      "url": "https://x.com/Time2Rip/status/2139049437876101121",
      "note": "X (@Time2Rip): pulled and sold on eBay for $4,999.99",
+     "by": "scan"
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2139066591270568313",
+     "note": "X (TP35): pulled by Hunt Breaks, 115/197",
      "by": "scan"
     }
    ],
@@ -6383,8 +6397,16 @@
    "q": "Tristan Peters debut patch auto",
    "rank": 100,
    "group": "Tristan Peters",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2027-01-01",
+     "kind": "social",
+     "url": "https://x.com/Tp35Cards/status/2139066787610423302",
+     "note": "X (TP35): pulled by BBQ Breaks, 116/197",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
