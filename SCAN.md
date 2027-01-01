@@ -39,3 +39,5 @@ The built-in browser is signed in to X, Instagram and Facebook (read only: never
 
 ## Rules
 No logos, no copied images; link to sources. Don't change the design, build.py or any chase list (no adding/removing hits) during a scan. Don't delete anything.
+
+- X note (Jan 2027): posts may have no <time> element. Key articles by their /status/ link and read the date from the visible text ("16h", "Dec 31, 2026"). The profile page can show stale "top" posts, so read TP35 with the search `from:Tp35Cards since:YYYY-MM-DD` (Latest) instead.

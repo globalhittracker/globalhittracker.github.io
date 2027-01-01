@@ -7,8 +7,8 @@
  "status": "live",
  "about": "The season-ending Chrome release, headlined by 197 one-of-one MLB Rookie Debut Patch Autographs. This page tracks every debut patch, plus the SuperFractors, printing plates, low-numbered autos and case-hit SuperFractors of the top 21 rookies, 11 current stars and the set's Hall of Famers. Only serial-numbered cards are tracked; unnumbered short prints and image variations are left out because there's no way to tell how many remain.",
  "searchPrefix": "2026 Topps Chrome Update",
- "lastScan": "2026-12-31T00:40:00Z",
- "summary": "113 of 197 MLB Debut Patch Autographs have surfaced. The newest are Elmer Rodriguez, Brandon Sproat and Matt Pushard (December 29). Shohei Ohtani's base SuperFractor 1/1 surfaced December 30, and Tatsuya Imai's base SuperFractor is listed on eBay.",
+ "lastScan": "2027-01-01T18:20:00Z",
+ "summary": "115 of 197 MLB Debut Patch Autographs have surfaced. The newest are Andrew Hoffmann (pulled by Katy Card Breaks) and Eduardo Rivera (sold on eBay). Shohei Ohtani's base SuperFractor surfaced December 30, and Hao-Yu Lee's rookie auto SuperFractor is listed at $45,000.",
  "tiers": {
   "rdpa": "Debut patches",
   "rookie": "Top rookies",
@@ -675,6 +675,13 @@
      "kind": "ebay-listed",
      "url": "https://x.com/Time2Rip/status/2135401637166588094",
      "note": "Pulled and listed on eBay (RA-TB), per Time 2 Rip",
+     "by": "scan"
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "ebay-listed",
+     "url": "https://x.com/Time2Rip/status/2138702991410729145",
+     "note": "X (@Time2Rip): listed on eBay for $19,999.99",
      "by": "scan"
     }
    ]
@@ -2732,8 +2739,16 @@
    "q": "Andrew Hoffmann debut patch auto",
    "rank": 100,
    "group": "Andrew Hoffmann",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2026-12-30",
+     "kind": "social",
+     "url": "https://x.com/GoldenBfloSprts/status/2138643581065982173",
+     "note": "X (@GoldenBfloSprts): 1/1 redemption pulled by Katy Card Breaks",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -3993,8 +4008,16 @@
    "q": "Eduardo Rivera debut patch auto",
    "rank": 100,
    "group": "Eduardo Rivera",
-   "copiesSeen": 0,
-   "sightings": [],
+   "copiesSeen": 1,
+   "sightings": [
+    {
+     "date": "2027-01-01",
+     "kind": "ebay-sold",
+     "url": "https://x.com/Time2Rip/status/2139049437876101121",
+     "note": "X (@Time2Rip): pulled and sold on eBay for $4,999.99",
+     "by": "scan"
+    }
+   ],
    "sub": "other"
   },
   {
@@ -6805,6 +6828,41 @@
   }
  ],
  "pulls": [
+  {
+   "id": "raleigh-autumn-sf",
+   "card": "Cal Raleigh Autumn Ascensions SuperFractor 1/1, listed on eBay",
+   "source": "X (@CardPurchaser)",
+   "url": "https://x.com/CardPurchaser/status/2138876839158325349",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "eldridge-iv-sf",
+   "card": "Bryce Eldridge Image Variation SuperFractor 1/1, listed on eBay",
+   "source": "X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2139048820449382823",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "donald-duck-mickey-sf",
+   "card": "Donald Duck (Orioles) Mickey and Friends Away Jersey SuperFractor 1/1, on eBay auction",
+   "source": "X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2139050270101545378",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "hao-yu-lee-ra-red",
+   "card": "Hao-Yu Lee Rookie Auto Red 2/5, from the first pack of a blaster",
+   "source": "Facebook (Sports Cards Nonsense)",
+   "url": "https://www.facebook.com/groups/sportscardsnonsense/posts/2177601483224508/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "hao-yu-lee-ra-sf",
+   "card": "Hao-Yu Lee Rookie Auto SuperFractor 1/1, listed on eBay for $45,000",
+   "source": "X (@Time2Rip)",
+   "url": "https://x.com/Time2Rip/status/2139049653257883680",
+   "date": "2027-01-01"
+  },
   {
    "id": "cole-young-rookies-sf",
    "card": "Cole Young rookie SuperFractor 1/1, pulled by Blez Sports Cards a day after his debut patch",
